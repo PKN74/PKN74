@@ -30,6 +30,6 @@ A recipe application built with JavaScript using an external API. It includes re
 [LinkedIn](https://www.linkedin.com/in/pyone-khant-naung/)
 
 
-[Portfolio](https://portfolio-master-bice-sigma.vercel.app)
+[Portfolio](https://www.kainaung.com)
 
 ⭐️ **Fun fact:** I prefer building small, complete projects that help me understand how the code actually works instead of just following tutorials.
