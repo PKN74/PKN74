@@ -1,13 +1,17 @@
 # Hi, I'm Pyone Khant Naung (Kai) 👋
 
+💼 Associate Software Engineer @ T1  
 🎓 CS Student @ University of the People  
-💻 Aspiring Full-Stack Developer  
-🚀 Currently building small projects while strengthening my JavaScript, Python, and web development skills.
+📍 Austin, TX  
+🚀 Building small, complete web apps in my own time with JavaScript and Python.
 
 ## 🔨 Projects
 
-🐍 **[Python To-Do App](https://github.com/PKN74/python-todo-app)**  
-A simple Python to-do application built to practice functions, file handling, and basic application structure.
+🏛️ **[kainaung.com](https://www.kainaung.com)**  
+My portfolio: one living 3D mosaic whose tiles flip into a new picture as you scroll. Built with plain JavaScript and WebGL2, no 3D library.
+
+🐍 **[Python Todo App](https://www.kainaung.com/todo/)**  
+A to-do list that builds a picture. Every task you finish lays part of a 3D Roman mosaic. Written in Python and running in the browser. My [first version](https://github.com/PKN74/python-todo-app) was a simple Streamlit app.
 
 🍴 **[Forkify](https://github.com/PKN74/Forki)**  
 A recipe application built with JavaScript using an external API. It includes recipe search, recipe details, servings adjustment, bookmarks, and other interactive features.
